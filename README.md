@@ -1,3 +1,9 @@
+# LCPU LLM From Scratch Assignment 1 Leaderboard
+本仓库用于大家完成作业一的leaderboard后更新成绩，参考原课程方式，大家需要对本仓库提交pull request来更新成绩。
+注意，你需要提交你的wandb链接，并且需要在pull request的描述中写明你的最终验证loss，以及你做了什么改动来达到这个结果。
+
+以下为原课程的readme内容：
+
 # CS336 Spring 2025 Assignment 1 (Basics) Leaderboard
 
 > [!NOTE]
@@ -25,6 +31,15 @@ We are considering adding an automated validation loss check, considering it's e
 If your loss seems too good to be true, make sure to validate your training and valdation datasets are correct, by checking decoded samples, and making sure your vocab is correct with 32k tokens.
 It should not be easy to get a validation loss better than 3.3.
 We validate at context length 512, so your reported validation loss should also be calculated with this setting.
+
+> [!NOTE]
+> 请将你的成绩修改到下面的**三个**表格中
+
+## LCPU LFS Leaderboard (Spring 2026)
+
+| Name           | Validation Loss | Link | Verification status (leave empty) |
+| :------------- | --------------: | ---: | --------------------------------: |
+| | | | | |
 
 ## OpenWebText (subsample) validation loss leaderboard
 
